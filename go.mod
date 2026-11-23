@@ -9,7 +9,7 @@ require (
 	webtyp.com/avatar v0.2.1
 	webtyp.com/components v0.8.75
 	webtyp.com/context v0.0.23
-	webtyp.com/dom v0.13.29
+	webtyp.com/dom v0.13.34
 	webtyp.com/fmt v1.0.2
 	webtyp.com/html v0.0.30
 	webtyp.com/lfm v0.1.3
@@ -18,7 +18,7 @@ require (
 	webtyp.com/qwen v0.4.7
 	webtyp.com/server v0.2.115
 	webtyp.com/sitec v0.2.93
-	webtyp.com/time v0.6.4
+	webtyp.com/time v0.6.7
 	webtyp.com/unixid v0.3.1
 )
 
