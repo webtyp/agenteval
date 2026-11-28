@@ -1,6 +1,6 @@
 //go:build wasm
 
-// web/client.go — the agent laboratory's page: a chat with the agent of web/workers/agent.
+// web/client.go — the agent laboratory's page: a chat with the agent of web/webworkers/agent.
 // Run it with the real models: go run ./cmd/lab (README, "Laboratorio").
 
 package main

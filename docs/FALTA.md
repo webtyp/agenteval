@@ -9,7 +9,7 @@ Los tres planes quedaron publicados. La cadena de 4 bits está completa y el dem
 **Por qué Jules no pudo con `app`:** `webtyp/depfind` es un repo **privado** y `app` depende de él. Ninguna sesión de Jules en `app` va a poder hacer `go get`; esos planes van en local, o hay que hacer público `depfind`. Lo dejé anotado en el master del agente.
 
 **Lo que hace ahora `app`:**
-- **Workers:** el demonio compila `web/workers/<name>` en segundo plano después del escaneo SSR. Cuando cambia un archivo `.go` de un paquete que el Worker importa, lo recompila (si llegan varios cambios seguidos, hace una sola recompilación) y recarga el navegador.
+- **Workers:** el demonio compila `web/webworkers/<name>` en segundo plano después del escaneo SSR. Cuando cambia un archivo `.go` de un paquete que el Worker importa, lo recompila (si llegan varios cambios seguidos, hace una sola recompilación) y recarga el navegador.
 - **Perfil del navegador:** Chrome usa un perfil fijo por proyecto, así lo que se copió a OPFS sobrevive entre sesiones.
 - **Pruebas:** agregué las del perfil y las de recompilación, y la suite completa está verde.
 

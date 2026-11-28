@@ -86,7 +86,7 @@ La aplicación pasa mensajes de ejemplo a `ui.New` y cada respuesta muestra una 
 | `lab/` | los archivos de modelos del laboratorio (`ArtifactSources()`) y `Serve` |
 | `lab/worker/` | el agente de prueba: un asistente de consultorio con dos herramientas (leer el horario, cambiarlo) |
 | `web/client.go` | la página: `ui.New(lab.Scripts)` |
-| `web/workers/agent/main.go` | el Worker: `agentworker.Serve(worker.Setup(ids))` |
+| `web/webworkers/agent/main.go` | el Worker: `agentworker.Serve(worker.Setup(ids))` |
 | `cmd/lab` | build de release + servidor HTTPS |
 
 Cómo correrlo:
@@ -103,7 +103,7 @@ modelos (≈ 1,2 GB) del servidor a su almacenamiento propio (OPFS) y verifica s
 arranca desde ahí sin descargar.
 
 Por qué `go run ./cmd/lab` y no solo `webtyp dev`: el servidor de desarrollo compila la página pero
-todavía no compila los Workers (`web/workers/`), y los modelos solo se publican en el build de
+todavía no compila los Workers (`web/webworkers/`), y los modelos solo se publican en el build de
 release (`/artifacts.json`, `/artifacts/`). Con `webtyp dev` se ve la interfaz; para hablar con el
 agente, `cmd/lab`.
 

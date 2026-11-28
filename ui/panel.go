@@ -38,7 +38,7 @@ type Panel struct {
 }
 
 // New returns the panel of the agent whose Worker scripts are s (sitec builds them from
-// web/workers/<name>: "/<name>.worker.js" and "/<name>.simd.worker.js").
+// web/webworkers/<name>: "/<name>.worker.js" and "/<name>.simd.worker.js").
 func New(s agentworker.Scripts, examples ...string) *Panel {
 	p := &Panel{
 		scripts:  s,

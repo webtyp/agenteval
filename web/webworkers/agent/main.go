@@ -1,4 +1,4 @@
-//go:build wasm
+//go:build wasm && tinygo
 
 // The agent laboratory's Web Worker: the lab's agent with the real models (lab/worker).
 package main
