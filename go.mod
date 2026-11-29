@@ -17,7 +17,7 @@ require (
 	webtyp.com/model v0.2.27
 	webtyp.com/qwen v0.4.7
 	webtyp.com/server v0.2.144
-	webtyp.com/sitec v0.2.109
+	webtyp.com/sitec v0.2.112
 	webtyp.com/time v0.6.7
 	webtyp.com/unixid v0.3.1
 )
@@ -47,8 +47,10 @@ require (
 	webtyp.com/color v0.1.2 // indirect
 	webtyp.com/crud v0.0.20 // indirect
 	webtyp.com/css v0.4.31 // indirect
+	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/decoder v0.6.0 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
+	webtyp.com/deploy v0.2.120 // indirect
 	webtyp.com/device v0.1.0 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.15 // indirect
@@ -60,6 +62,7 @@ require (
 	webtyp.com/image v0.1.16 // indirect
 	webtyp.com/js v0.1.8 // indirect
 	webtyp.com/json v0.5.40 // indirect
+	webtyp.com/keyring v0.2.10 // indirect
 	webtyp.com/lang v0.1.22 // indirect
 	webtyp.com/mcp v0.3.36 // indirect
 	webtyp.com/minify/v2 v2.25.1 // indirect
@@ -75,6 +78,7 @@ require (
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
 	webtyp.com/vector v0.1.1 // indirect
+	webtyp.com/webauthn v0.1.16 // indirect
 	webtyp.com/weights v0.4.0 // indirect
 	webtyp.com/widget v0.6.53 // indirect
 )
