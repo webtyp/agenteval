@@ -71,7 +71,7 @@ require (
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/storage v0.2.8 // indirect
 	webtyp.com/svg v0.3.43 // indirect
-	webtyp.com/tinygo v1.0.1 // indirect
+	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/tokenizer v0.4.2 // indirect
 	webtyp.com/vector v0.1.1 // indirect
 	webtyp.com/weights v0.4.0 // indirect
