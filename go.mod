@@ -1,6 +1,6 @@
 module webtyp.com/agenteval
 
-go 1.26.8
+go 1.27.4
 
 require (
 	webtyp.com/agent v1.1.15
@@ -17,7 +17,7 @@ require (
 	webtyp.com/model v0.2.27
 	webtyp.com/qwen v0.4.7
 	webtyp.com/server v0.2.144
-	webtyp.com/sitec v0.2.107
+	webtyp.com/sitec v0.2.108
 	webtyp.com/time v0.6.7
 	webtyp.com/unixid v0.3.1
 )
@@ -30,14 +30,13 @@ require (
 	github.com/go-jose/go-jose/v4 v4.1.4 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	github.com/smallstep/truststore v0.13.0 // indirect
-	github.com/tdewolff/minify/v2 v2.24.8 // indirect
-	github.com/tdewolff/parse/v2 v2.8.5 // indirect
+	github.com/tdewolff/parse/v2 v2.25.0 // indirect
 	golang.org/x/crypto v0.58.1-0.20261009181718-2f1f834330b2 // indirect
 	golang.org/x/image v0.45.0 // indirect
 	golang.org/x/mod v0.41.0 // indirect
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	golang.org/x/tools v0.51.0 // indirect
 	howett.net/plist v1.0.0 // indirect
@@ -57,11 +56,13 @@ require (
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/font v0.0.5 // indirect
+	webtyp.com/goesm v0.1.0 // indirect
 	webtyp.com/image v0.1.16 // indirect
 	webtyp.com/js v0.1.8 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/lang v0.1.22 // indirect
 	webtyp.com/mcp v0.3.36 // indirect
+	webtyp.com/minify/v2 v2.25.1 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/nn v0.5.0 // indirect
