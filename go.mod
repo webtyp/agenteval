@@ -16,7 +16,7 @@ require (
 	webtyp.com/llm v0.2.3
 	webtyp.com/model v0.2.27
 	webtyp.com/qwen v0.4.7
-	webtyp.com/server v0.2.146
+	webtyp.com/server v0.2.147
 	webtyp.com/sitec v0.2.112
 	webtyp.com/time v0.6.7
 	webtyp.com/unixid v0.3.1
@@ -71,7 +71,7 @@ require (
 	webtyp.com/nn v0.5.0 // indirect
 	webtyp.com/opfs v0.1.3 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
-	webtyp.com/router v0.5.11 // indirect
+	webtyp.com/router v0.5.13 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/storage v0.2.8 // indirect
 	webtyp.com/svg v0.3.43 // indirect
