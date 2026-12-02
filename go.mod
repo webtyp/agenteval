@@ -80,7 +80,7 @@ require (
 	webtyp.com/vector v0.1.1 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 	webtyp.com/weights v0.4.0 // indirect
-	webtyp.com/widget v0.6.54 // indirect
+	webtyp.com/widget v0.6.57 // indirect
 )
 
 // dom v0.13.19 made Show lazy and components is not migrated yet: back to ../dom once it is.

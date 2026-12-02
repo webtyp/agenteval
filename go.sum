@@ -163,5 +163,5 @@ webtyp.com/webauthn v0.1.16 h1:JgR4KiUgwnb0wmCTHjayiyWQEhV1BTAzEqeFwnmALZg=
 webtyp.com/webauthn v0.1.16/go.mod h1:U3ea6ePslpyNWtMyweq+NAslSaU+J9v1HYO3tGZwdvQ=
 webtyp.com/weights v0.4.0 h1:ey3R0O6MkJLrv3RBWTtk9Fksf37NL97qDe7e1XKYCj8=
 webtyp.com/weights v0.4.0/go.mod h1:KclzOcxyL4JJA9+6IqKVR6QKTIJFQCRSvBbzXQKmlnY=
-webtyp.com/widget v0.6.54 h1:ntGOjkCTXSNdvztQZNuLDCIp564xASwQBaHiu8hAZyU=
-webtyp.com/widget v0.6.54/go.mod h1:7+4i0QpmyH/GYiQAliXJgCK3jgTiUfi/p+hzPpSfk8Q=
+webtyp.com/widget v0.6.57 h1:DLCE4vZwYxgVTAgeRPqshAh5MqeKfCbZaWKYqqORhZY=
+webtyp.com/widget v0.6.57/go.mod h1:vkE2Q1du59WwdKsTKAX1wdz24IMPWCslQkg5Ozis6M4=
