@@ -17,7 +17,7 @@ require (
 	webtyp.com/model v0.2.27
 	webtyp.com/qwen v0.4.7
 	webtyp.com/server v0.2.148
-	webtyp.com/sitec v0.2.112
+	webtyp.com/sitec v0.2.117
 	webtyp.com/time v0.6.7
 	webtyp.com/unixid v0.3.1
 )
