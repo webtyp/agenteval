@@ -7,10 +7,10 @@ require (
 	webtyp.com/agentworker v0.1.57
 	webtyp.com/artifacts v0.1.1
 	webtyp.com/avatar v0.2.1
-	webtyp.com/components v0.8.80
+	webtyp.com/components v0.8.83
 	webtyp.com/context v0.0.23
 	webtyp.com/dom v0.13.34
-	webtyp.com/fmt v1.0.4
+	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.34
 	webtyp.com/lfm v0.1.3
 	webtyp.com/llm v0.2.3
@@ -46,7 +46,7 @@ require (
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/color v0.1.2 // indirect
 	webtyp.com/crud v0.0.22 // indirect
-	webtyp.com/css v0.4.31 // indirect
+	webtyp.com/css v0.4.36 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/decoder v0.6.0 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
@@ -80,7 +80,7 @@ require (
 	webtyp.com/vector v0.1.1 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 	webtyp.com/weights v0.4.0 // indirect
-	webtyp.com/widget v0.6.53 // indirect
+	webtyp.com/widget v0.6.54 // indirect
 )
 
 // dom v0.13.19 made Show lazy and components is not migrated yet: back to ../dom once it is.
