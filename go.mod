@@ -3,7 +3,7 @@ module webtyp.com/agenteval
 go 1.27.4
 
 require (
-	webtyp.com/agent v1.1.15
+	webtyp.com/agent v1.1.27
 	webtyp.com/agentworker v0.1.57
 	webtyp.com/artifacts v0.1.1
 	webtyp.com/avatar v0.2.1
