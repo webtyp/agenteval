@@ -13,7 +13,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/html v0.0.34
 	webtyp.com/lfm v0.1.3
-	webtyp.com/llm v0.2.3
+	webtyp.com/llm v0.2.6
 	webtyp.com/model v0.2.27
 	webtyp.com/qwen v0.4.7
 	webtyp.com/server v0.2.148
